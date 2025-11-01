@@ -1,0 +1,149 @@
+[2025-11-01 16:31:03] User added: ID=1, Name=Alice_Admin, Role=Admin
+[2025-11-01 16:31:03] Access matrix saved and encrypted
+[2025-11-01 16:31:03] User added: ID=2, Name=Bob_Owner, Role=User
+[2025-11-01 16:31:03] Access matrix saved and encrypted
+[2025-11-01 16:31:03] User added: ID=3, Name=Charlie_User, Role=User
+[2025-11-01 16:31:03] Access matrix saved and encrypted
+[2025-11-01 16:31:03] User added: ID=4, Name=Dave_Guest, Role=Guest
+[2025-11-01 16:31:03] Access matrix saved and encrypted
+[2025-11-01 16:31:03] Resource added: ID=1, Name=Document1.txt, Owner=Bob_Owner
+[2025-11-01 16:31:03] Access matrix saved and encrypted
+[2025-11-01 16:31:03] Resource added: ID=2, Name=Database.db, Owner=Alice_Admin
+[2025-11-01 16:31:03] Access matrix saved and encrypted
+[2025-11-01 16:31:03] Resource added: ID=3, Name=Config.cfg, Owner=Bob_Owner
+[2025-11-01 16:31:03] Access matrix saved and encrypted
+[2025-11-01 16:31:03] System started
+[2025-11-01 16:31:03] ACCESS GRANTED: User=Bob_Owner (ID=2), Operation=READ, Resource=Document1.txt (ID=1)
+[2025-11-01 16:31:03] ACCESS DENIED: User=Dave_Guest (ID=4), Operation=WRITE, Resource=Document1.txt (ID=1)
+[2025-11-01 16:31:03] PERMISSION GRANTED: Bob_Owner granted READ  to Charlie_User for resource Document1.txt
+[2025-11-01 16:31:03] Access matrix saved and encrypted
+[2025-11-01 16:31:03] ACCESS GRANTED: User=Charlie_User (ID=3), Operation=READ, Resource=Document1.txt (ID=1)
+[2025-11-01 16:31:03] PERMISSION DENIED: Charlie_User attempted to grant access to resource Document1.txt (not owner)
+[2025-11-01 16:31:03] PERMISSION REVOKED: Bob_Owner revoked READ  from Charlie_User for resource Document1.txt
+[2025-11-01 16:31:03] Access matrix saved and encrypted
+[2025-11-01 16:31:03] ACCESS DENIED: User=Charlie_User (ID=3), Operation=READ, Resource=Document1.txt (ID=1)
+[2025-11-01 16:31:03] PERMISSION GRANTED: Alice_Admin granted WRITE  to Charlie_User for resource Database.db
+[2025-11-01 16:31:03] Access matrix saved and encrypted
+[2025-11-01 16:31:03] ACCESS GRANTED: User=Charlie_User (ID=3), Operation=WRITE, Resource=Database.db (ID=2)
+Loading access matrix...
+System initialized with sample users and resources
+
+╔════════════════════════════════════════════════╗
+║    Lampson's Access Matrix Control System     ║
+╚════════════════════════════════════════════════╝
+
+1.  Verify and Execute Access
+2.  Grant Permission
+3.  Revoke Permission
+4.  View Access Matrix
+5.  View Users
+6.  View Resources
+7.  Add New User
+8.  Add New Resource
+9.  Run Test Scenarios
+10. View Access Log
+0.  Exit
+
+Choice: 
+=== Running Test Scenarios ===
+
+Test 1: Authorized access by owner
+
+✓ Access Granted: READ operation on 'Document1.txt' by Bob_Owner
+
+Test 2: Unauthorized access by guest
+
+✗ Access Denied: Dave_Guest does not have WRITE permission for 'Document1.txt'
+
+Test 3: Owner grants permission to regular user
+
+✓ Permission granted successfully
+
+Test 4: Regular user attempts authorized access after grant
+
+✓ Access Granted: READ operation on 'Document1.txt' by Charlie_User
+
+Test 5: Regular user attempts to grant permission (should fail)
+
+✗ Permission denied: Only resource owner or admin can grant access
+
+Test 6: Owner revokes permission from user
+
+✓ Permission revoked successfully
+
+Test 7: User attempts access after revocation (should fail)
+
+✗ Access Denied: Charlie_User does not have READ permission for 'Document1.txt'
+
+Test 8: Admin overrides and grants permission
+
+✓ Permission granted successfully
+
+Test 9: User accesses resource after admin grant
+
+✓ Access Granted: WRITE operation on 'Database.db' by Charlie_User
+
+=== Test Scenarios Complete ===
+
+╔════════════════════════════════════════════════╗
+║    Lampson's Access Matrix Control System     ║
+╚════════════════════════════════════════════════╝
+
+1.  Verify and Execute Access
+2.  Grant Permission
+3.  Revoke Permission
+4.  View Access Matrix
+5.  View Users
+6.  View Resources
+7.  Add New User
+8.  Add New Resource
+9.  Run Test Scenarios
+10. View Access Log
+0.  Exit
+
+Choice: 
+=== Access Matrix ===
+User ID    User Name            Resource             Rights                        
+--------------------------------------------------------------------------------
+2          Bob_Owner            Document1.txt        OWNER READ WRITE EXECUTE      
+1          Alice_Admin          Database.db          OWNER READ WRITE EXECUTE      
+2          Bob_Owner            Config.cfg           OWNER READ WRITE EXECUTE      
+3          Charlie_User         Database.db          WRITE                         
+
+
+╔════════════════════════════════════════════════╗
+║    Lampson's Access Matrix Control System     ║
+╚════════════════════════════════════════════════╝
+
+1.  Verify and Execute Access
+2.  Grant Permission
+3.  Revoke Permission
+4.  View Access Matrix
+5.  View Users
+6.  View Resources
+7.  Add New User
+8.  Add New Resource
+9.  Run Test Scenarios
+10. View Access Log
+0.  Exit
+
+Choice: 
+╔════════════════════════════════════════════════╗
+║    Lampson's Access Matrix Control System     ║
+╚════════════════════════════════════════════════╝
+
+1.  Verify and Execute Access
+2.  Grant Permission
+3.  Revoke Permission
+4.  View Access Matrix
+5.  View Users
+6.  View Resources
+7.  Add New User
+8.  Add New Resource
+9.  Run Test Scenarios
+10. View Access Log
+0.  Exit
+
+Choice: 
+Saving and exiting...
+Goodbye!
