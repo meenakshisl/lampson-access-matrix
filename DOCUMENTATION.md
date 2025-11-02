@@ -13,7 +13,66 @@ This program implements Lampson's Access Matrix model for access control, featur
 - **Access Matrix**: Maps users to resources with specific permissions
 
 ### 2. Access Control Verification
-- Verifies user permissions before allowing operations
+- Verifies user permissions before allowing operationș
+
+
+- [Lampson's Access Matrix Implementation - Documentation](#lampsons-access-matrix-implementation---documentation)
+  - [Overview](#overview)
+  - [Features Implemented](#features-implemented)
+    - [1. Core Access Matrix](#1-core-access-matrix)
+    - [2. Access Control Verification](#2-access-control-verification)
+    - [3. Permission Delegation (Owner-Only)](#3-permission-delegation-owner-only)
+    - [4. Permission Revocation](#4-permission-revocation)
+    - [5. Role-Based Access Control (RBAC)](#5-role-based-access-control-rbac)
+    - [6. Matrix Persistence](#6-matrix-persistence)
+    - [7. Security Logging and Auditing](#7-security-logging-and-auditing)
+    - [8. Concurrency Handling](#8-concurrency-handling)
+    - [9. Command-Line Interface](#9-command-line-interface)
+  - [Compilation and Execution](#compilation-and-execution)
+    - [Prerequisites](#prerequisites)
+    - [Build Instructions](#build-instructions)
+    - [Clean Up](#clean-up)
+  - [Usage Guide](#usage-guide)
+    - [Initial Setup](#initial-setup)
+    - [Menu Options](#menu-options)
+      - [1. Verify and Execute Access](#1-verify-and-execute-access)
+      - [2. Grant Permission](#2-grant-permission)
+      - [3. Revoke Permission](#3-revoke-permission)
+      - [4. View Access Matrix](#4-view-access-matrix)
+      - [5. View Users](#5-view-users)
+      - [6. View Resources](#6-view-resources)
+      - [7. Add New User](#7-add-new-user)
+      - [8. Add New Resource](#8-add-new-resource)
+      - [9. Run Test Scenarios](#9-run-test-scenarios)
+      - [10. View Access Log](#10-view-access-log)
+  - [Security Features](#security-features)
+    - [Encryption](#encryption)
+    - [Audit Logging](#audit-logging)
+    - [Role-Based Security](#role-based-security)
+    - [Input Validation](#input-validation)
+  - [Test Scenarios](#test-scenarios)
+  - [File Structure](#file-structure)
+  - [Design Decisions](#design-decisions)
+    - [Data Structures](#data-structures)
+    - [Concurrency](#concurrency)
+    - [Persistence](#persistence)
+    - [Logging](#logging)
+  - [Limitations and Future Enhancements](#limitations-and-future-enhancements)
+    - [Current Limitations](#current-limitations)
+    - [Potential Enhancements](#potential-enhancements)
+  - [Security Best Practices](#security-best-practices)
+  - [Troubleshooting](#troubleshooting)
+    - [Program won't compile](#program-wont-compile)
+    - [Can't load matrix file](#cant-load-matrix-file)
+    - [Permission denied errors](#permission-denied-errors)
+    - [Log file too large](#log-file-too-large)
+  - [References](#references)
+  - [Author](#author)
+  - [License](#license)
+
+<!-- /code_chunk_output -->
+
+
 - Logs all access attempts (successful and failed)
 - Log includes:
   - Timestamp

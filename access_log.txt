@@ -1,22 +1,36 @@
-[2025-11-01 16:45:23] System initialized
-[2025-11-01 16:45:23] User added: alice (Role: User)
-[2025-11-01 16:45:23] Access matrix saved to file
-[2025-11-01 16:45:23] User added: bob (Role: User)
-[2025-11-01 16:45:23] Access matrix saved to file
-[2025-11-01 16:45:23] User added: guest (Role: Guest)
-[2025-11-01 16:45:23] Access matrix saved to file
-[2025-11-01 16:45:23] Resource added: document.txt (Owner: alice)
-[2025-11-01 16:45:23] Access matrix saved to file
-[2025-11-01 16:45:23] Resource added: script.sh (Owner: bob)
-[2025-11-01 16:45:23] Access matrix saved to file
-[2025-11-01 16:45:23] ACCESS GRANTED - User: alice (ID: 2) | Operation: read | Resource: document.txt (ID: 1) | Timestamp: 2025-11-01 16:45:23
-[2025-11-01 16:45:23] ACCESS DENIED - User: bob (ID: 3) | Operation: read | Resource: document.txt (ID: 1) | Timestamp: 2025-11-01 16:45:23 | Reason: Insufficient permissions
-[2025-11-01 16:45:23] PERMISSION GRANTED - Granter: alice | Grantee: bob | Resource: document.txt | Permission: read | Timestamp: 2025-11-01 16:45:23
-[2025-11-01 16:45:23] Access matrix saved to file
-[2025-11-01 16:45:23] ACCESS GRANTED - User: bob (ID: 3) | Operation: read | Resource: document.txt (ID: 1) | Timestamp: 2025-11-01 16:45:23
-[2025-11-01 16:45:23] PERMISSION REVOKED - Revoker: alice | Revokee: bob | Resource: document.txt | Permission: read | Timestamp: 2025-11-01 16:45:23
-[2025-11-01 16:45:23] Access matrix saved to file
-[2025-11-01 16:45:23] ACCESS DENIED - User: bob (ID: 3) | Operation: read | Resource: document.txt (ID: 1) | Timestamp: 2025-11-01 16:45:23 | Reason: Insufficient permissions
-[2025-11-01 16:45:23] ACCESS GRANTED - User: admin (ID: 1) | Operation: read | Resource: document.txt (ID: 1) | Timestamp: 2025-11-01 16:45:23
-[2025-11-01 16:45:23] PERMISSION GRANT DENIED - bob attempted to grant permissions on document.txt (not owner)
-[2025-11-01 16:45:23] Access matrix saved to file
+[2025-11-02 09:27:15] System initialized
+[2025-11-02 09:34:17] System initialized
+[2025-11-02 09:34:30] User added: alice (Role: User)
+[2025-11-02 09:34:30] Access matrix saved to file
+[2025-11-02 09:34:55] User added: bob (Role: User)
+[2025-11-02 09:34:55] Access matrix saved to file
+[2025-11-02 09:35:03] User added: guest (Role: Guest)
+[2025-11-02 09:35:03] Access matrix saved to file
+[2025-11-02 19:27:15] Access matrix saved to file
+[2025-11-02 19:32:31] System initialized
+[2025-11-02 19:32:31] Access matrix loaded from file
+[2025-11-02 19:32:55] System initialized
+[2025-11-02 19:32:55] Access matrix loaded from file
+[2025-11-02 19:36:53] System initialized
+[2025-11-02 19:36:53] Access matrix loaded from file
+[2025-11-02 19:37:12] Resource added: document.txt (Owner: alice)
+[2025-11-02 19:37:12] Access matrix saved to file
+[2025-11-02 19:37:32] Resource added: script.sh (Owner: bob)
+[2025-11-02 19:37:32] Access matrix saved to file
+[2025-11-02 19:37:34] Access matrix saved to file
+[2025-11-02 19:42:39] System initialized
+[2025-11-02 19:42:39] Access matrix loaded from file
+[2025-11-02 19:55:05] ACCESS GRANTED - User: alice (ID: 2) | Operation: read | Resource: document.txt (ID: 1) | Timestamp: 2025-11-02 19:55:05
+[2025-11-02 19:57:24] ACCESS DENIED - User: bob (ID: 3) | Operation: read | Resource: document.txt (ID: 1) | Timestamp: 2025-11-02 19:57:24 | Reason: Insufficient permissions
+[2025-11-02 19:58:41] PERMISSION GRANTED - Granter: alice | Grantee: bob | Resource: document.txt | Permission: read | Timestamp: 2025-11-02 19:58:41
+[2025-11-02 19:58:41] Access matrix saved to file
+[2025-11-02 20:01:12] ACCESS GRANTED - User: bob (ID: 3) | Operation: read | Resource: document.txt (ID: 1) | Timestamp: 2025-11-02 20:01:12
+[2025-11-02 20:02:57] ACCESS DENIED - User: guest (ID: 4) | Operation: read | Resource: document.txt (ID: 1) | Timestamp: 2025-11-02 20:02:57 | Reason: Insufficient permissions
+[2025-11-02 20:23:16] PERMISSION REVOKED - Revoker: alice | Revokee: bob | Resource: document.txt | Permission: read | Timestamp: 2025-11-02 20:23:16
+[2025-11-02 20:23:16] Access matrix saved to file
+[2025-11-02 20:31:59] ACCESS GRANTED - User: admin (ID: 1) | Operation: read | Resource: document.txt (ID: 1) | Timestamp: 2025-11-02 20:31:59
+[2025-11-02 20:33:29] PERMISSION GRANT DENIED - bob attempted to grant permissions on document.txt (not owner)
+[2025-11-02 20:38:39] Access matrix saved to file
+[2025-11-02 20:39:40] System initialized
+[2025-11-02 20:39:40] Access matrix loaded from file
+[2025-11-02 20:42:57] Access matrix saved to file
